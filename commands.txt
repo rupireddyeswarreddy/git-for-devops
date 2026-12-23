@@ -1,0 +1,37 @@
+python testing.py
+  python3 testing.py
+  clear
+  rm testing.py
+  git init
+  clear
+  ls
+  ls -a
+  ls -la
+  git status
+  clear
+  ls
+  clear
+  ls
+  clear
+  python3 testing.py
+  git status
+  clear
+  git add testing.py
+  git status
+  git rm --cached testing.py
+  git status
+  clear
+  git diff --staged
+  git status
+  git add .
+  clear
+  git status
+  git commit -m "Added testing file"
+  clear
+  rm testing.py
+  git status
+  git restore testing.py
+  clear
+  git remote -v
+  git push origin master
+  git status
