@@ -1,3 +1,4 @@
+# This file contains all the commands that i used......
 python testing.py
   python3 testing.py
   clear
